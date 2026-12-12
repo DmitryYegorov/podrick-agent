@@ -1,7 +1,7 @@
 package agent
 
 import (
-	"github.com/DmitryYegorov/go-file-agent/tools"
+	"github.com/DmitryYegorov/podrick-agent/tools"
 
 	"github.com/Ingenimax/agent-sdk-go/pkg/agent"
 	"github.com/Ingenimax/agent-sdk-go/pkg/llm/ollama"

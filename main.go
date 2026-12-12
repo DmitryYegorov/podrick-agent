@@ -3,8 +3,8 @@ package main
 import (
 	"log"
 
-	"github.com/DmitryYegorov/go-file-agent/agent"
-	"github.com/DmitryYegorov/go-file-agent/chat"
+	"github.com/DmitryYegorov/podrick-agent/agent"
+	"github.com/DmitryYegorov/podrick-agent/chat"
 )
 
 func main() {

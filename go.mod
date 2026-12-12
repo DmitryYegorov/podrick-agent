@@ -1,4 +1,4 @@
-module github.com/DmitryYegorov/go-file-agent
+module github.com/DmitryYegorov/podrick-agent
 
 go 1.26.1
 
